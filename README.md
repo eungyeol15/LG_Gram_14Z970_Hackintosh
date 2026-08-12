@@ -4,7 +4,7 @@ OpenCore Hackintosh EFI for LG gram 2017 14Z970
 ![screenshot](https://i.imgur.com/Ud5qpvN.jpeg)
 
 ## Overview
-- Lastest macOS Sonoma
+- Latest macOS Sonoma
 - OpenCore 1.0.5
 
 ## Hardware
